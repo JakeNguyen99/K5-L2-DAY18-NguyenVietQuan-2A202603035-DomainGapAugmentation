@@ -1,0 +1,81 @@
+{
+  "name": "hsv_100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: jitter độ sáng vừa phải trên hỗn hợp 100 ảnh synthetic cải thiện độ bền với ánh sáng khác nhau.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "hsv_v": 0.2
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 88,
+  "labels": "73270c8751b2",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 9,
+        "fp": 4,
+        "ap50": 37.3,
+        "recall": 31.0,
+        "precision": 69.2
+      },
+      "car": {
+        "support": 104,
+        "tp": 62,
+        "fp": 15,
+        "ap50": 70.1,
+        "recall": 59.6,
+        "precision": 80.5
+      },
+      "all": {
+        "support": 133,
+        "tp": 71,
+        "fp": 19,
+        "ap50": 53.7,
+        "recall": 53.4,
+        "precision": 78.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "mosaic_100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: thêm mosaic lên cấu hình jitter độ sáng có thể giúp phát hiện vật thể nhỏ trong cảnh đông.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "hsv_v": 0.2,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 89,
+  "labels": "73270c8751b2",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 7,
+        "fp": 6,
+        "ap50": 44.4,
+        "recall": 24.1,
+        "precision": 53.8
+      },
+      "car": {
+        "support": 104,
+        "tp": 63,
+        "fp": 17,
+        "ap50": 69.7,
+        "recall": 60.6,
+        "precision": 78.8
+      },
+      "all": {
+        "support": 133,
+        "tp": 70,
+        "fp": 23,
+        "ap50": 57.0,
+        "recall": 52.6,
+        "precision": 75.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}
