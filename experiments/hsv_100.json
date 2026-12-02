@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: jitter độ sáng vừa phải trên hỗn hợp 100 ảnh synthetic cải thiện độ bền với ánh sáng khác nhau.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"hsv_v": 0.2},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: thêm mosaic lên cấu hình jitter độ sáng có thể giúp phát hiện vật thể nhỏ trong cảnh đông.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"hsv_v": 0.2, "mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: 100 ảnh synthetic có thể giảm nhiễu domain so với 200 ảnh khi trộn cùng ảnh thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

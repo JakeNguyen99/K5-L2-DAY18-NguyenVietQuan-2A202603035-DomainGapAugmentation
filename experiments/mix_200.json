@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: thêm 200 ảnh synthetic vào ảnh thật sẽ giúp mô hình nhận diện bối cảnh đa dạng hơn.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
