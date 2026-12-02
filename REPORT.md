@@ -37,3 +37,4 @@ Lượt thu1 giả thuyết thêm 200 ảnh synthetic sẽ giúp mô hình nhậ
 | thu1 | 30+200+0 | 400 | 480 | 10 | 52.4 | 71.0 | 33.8 | 54.1 | 79.1 | 99.8 |
 
 Theo AP50 thật trên 24 ảnh đánh giá, mosaic_100 hiện tốt nhất với 57.0, tăng 10.8 điểm so với real_only. Tuy nhiên precision của mosaic_100 là 75.3, thấp hơn mix_100 ở 79.2, nên cần đối chiếu ảnh misses để cân nhắc dự đoán thừa. Việc chọn cấu hình dựa trên cùng 24 ảnh thật dùng để so nhiều lượt có thể dẫn đến overfitting tập đánh giá nhỏ; kết quả không chứng minh tổng quát hóa. Tập chấm riêng của Coach chưa có trong dữ liệu này.
+
